@@ -9,7 +9,7 @@ permalink: /ruaoc/fr/user-agreement/
 
 # Conditions d’utilisation - Rua OC
 
-*Version : 1.0 · Mise à jour et entrée en vigueur : 30 octobre 2026*
+*Version : 1.1 · Mise à jour et entrée en vigueur : 6 décembre 2026*
 
 Ces conditions concernent l’application macOS « Rua OC » (« l’Application »), fournie par GuiFu Wu (吴贵福), pseudonyme Futu (福涂), « l’Auteur ». Contact : [faurewu@icloud.com](mailto:faurewu@icloud.com).
 
@@ -23,7 +23,7 @@ Les fonctionnalités comprennent : mondes, fiches et modèles, attributs et text
 
 Les données principales sont locales et aucun compte propre à l’Application n’est requis. iCloud utilise le compte connecté à macOS et nécessite services système, réseau et espace disponible. L’Application ne propose actuellement ni communauté publique, collaboration, plateforme de publication, ni IA générative en ligne. Les annonces de fonctions à venir dans Accueil, Espace et Mise en scène ne valent ni disponibilité ni date promise.
 
-L’Application prend actuellement en charge les **Mac Apple Silicon sous macOS 15.6 ou version ultérieure**. L’affichage peut varier selon système, appareil et ressources. Les exigences futures figurent dans les informations de chaque version.
+L’Application prend actuellement en charge les **Mac Apple Silicon sous macOS 15.0 ou version ultérieure**. L’affichage peut varier selon système, appareil et ressources. Les exigences futures figurent dans les informations de chaque version.
 
 ## 2. Licence et composants tiers
 
@@ -69,7 +69,7 @@ Avant modification importante, suppression en masse, import, changement d’appa
 
 ## 5. iCloud
 
-iCloud est désactivé par défaut, activable directement pendant la configuration ou dans Gestion des données. Vous pouvez continuer localement sans l’activer. Le périmètre initial est tout ; une fois actif, choisissez tout ou une sélection. Les relations nécessaires sont incluses, et tout comprend les créations futures. La base privée appartient au compte iCloud système actuel, sans publication à d’autres utilisateurs.
+iCloud est désactivé par défaut, activable dans Réglages → Gestion des données. Vous pouvez continuer localement sans l’activer. Le périmètre initial est tout ; une fois actif, choisissez tout ou une sélection. Les relations nécessaires sont incluses, et tout comprend les créations futures. La base privée appartient au compte iCloud système actuel, sans publication à d’autres utilisateurs.
 
 La ligne du réglage explique le stockage privé, l’absence d’envoi au développeur ou à d’autres serveurs et la conservation des copies existantes. L’activation est directe, sans dialogue de confirmation ou déclaration à cocher. La région suit le compte, sans choix manuel. Un changement de compte suspend iCloud ; une réactivation volontaire utilise le compte actuel. L’interface ne recueille ni âge ni identité parentale. Les moins de 14 ans doivent néanmoins être guidés et obtenir les consentements nécessaires selon les règles de la politique de confidentialité, y compris pour synchroniser. Destinataires, régions, contacts et droits figurent dans ses sections 8 et 10.
 

@@ -151,7 +151,7 @@ Rua OC 是一般用途的創作工具，並非專為兒童設計。App Store 顯
 - **開發者及個人資訊處理者：** 吳貴福（GuiFu Wu，筆名：福塗）
 - **隱私及兒童個人資訊保護聯絡人：** 吳貴福
 - **郵箱：** [faurewu@icloud.com](mailto:faurewu@icloud.com)
-- **相關條款：** [使用者協議（簡體中文）](https://faurewu.github.io/legal/ruaoc/user-agreement/)
+- **相關條款：** [使用者協議](user-agreement.md)
 
 ---
 

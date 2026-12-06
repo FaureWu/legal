@@ -9,7 +9,7 @@ permalink: /ruaoc/en/user-agreement/
 
 # User Agreement - Rua OC
 
-*Version: 1.0 · Updated and effective: October 30, 2026*
+*Version: 1.1 · Updated and effective: December 6, 2026*
 
 This agreement applies to the macOS app “Rua OC” (the “App”), provided by GuiFu Wu (吴贵福), pen name Futu (福涂), referred to as the “Author”. Contact: [faurewu@icloud.com](mailto:faurewu@icloud.com).
 
@@ -23,7 +23,7 @@ Its features include worlds, records and templates, attributes and text editing,
 
 Core creative data is stored locally. You do not need to register an App account. iCloud sync uses the iCloud account currently signed in to macOS and requires the relevant system services, a network connection and available storage. The App does not currently provide a public community, collaboration, a content publishing platform or cloud-based generative AI. “Coming soon” messages in Home, Space and Performance do not mean those features are available or promise a release date.
 
-The App currently supports Apple Silicon Macs running macOS 15.6 or later. Display results may vary by system, device and assets. Requirements for later versions are subject to their release information.
+The App currently supports Apple Silicon Macs running macOS 15.0 or later. Display results may vary by system, device and assets. Requirements for later versions are subject to their release information.
 
 ## 2. Software license and third-party components
 
@@ -71,7 +71,7 @@ Keep independent backups before major edits, bulk deletion, import, device chang
 
 ## 5. iCloud sync
 
-iCloud sync is off by default. You can enable it directly in first-use feature settings or Settings → Data Management, or leave it off and continue using local features. The initial scope is all data. Once enabled in Data Management, the scope controls let you choose all or selected data. Required related content is included automatically; “All data” also includes future creations. Data is stored in the App’s private database for the current system iCloud account and is not published to other users.
+iCloud sync is off by default. You can enable it in Settings → Data Management, or leave it off and continue using local features. The initial scope is all data. Once enabled in Data Management, the scope controls let you choose all or selected data. Required related content is included automatically; “All data” also includes future creations. Data is stored in the App’s private database for the current system iCloud account and is not published to other users.
 
 The sync row explains private-account storage, that data is not sent to the developer or other servers, and the retention of existing copies. After reading it, you can enable sync directly without a confirmation dialog or checkbox declaration. The service region follows the system iCloud account and requires no manual selection. Account changes pause sync; actively enabling it again uses the current account. The interface does not collect age or guardian identity. Users under 14 must still be guided by a guardian under the Privacy Policy’s child-specific rules, including deciding whether to sync and obtaining consent where legally required. Keeping sync off does not affect local features. Recipients, regions, contacts and rights procedures are explained in Sections 8 and 10 of the Privacy Policy.
 

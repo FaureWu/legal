@@ -9,7 +9,7 @@ permalink: /ruaoc/de/user-agreement/
 
 # Nutzungsvereinbarung - Rua OC
 
-*Version: 1.0 · Aktualisiert und gültig ab: 30. Oktober 2026*
+*Version: 1.1 · Aktualisiert und gültig ab: 6. Dezember 2026*
 
 Diese Vereinbarung gilt für die macOS-App „Rua OC“ („App“), angeboten von GuiFu Wu (吴贵福), Pseudonym Futu (福涂), nachfolgend „Autor“. Kontakt: [faurewu@icloud.com](mailto:faurewu@icloud.com).
 
@@ -23,7 +23,7 @@ Zu den Funktionen gehören: Welten, Einträge und Vorlagen, Attribute und Texte,
 
 Zentrale kreative Daten bleiben lokal. Ein eigenes App-Konto ist nicht nötig. iCloud verwendet das in macOS angemeldete Konto und benötigt Systemdienste, Netzwerk und freien Speicher. Öffentliche Community, Zusammenarbeit, Veröffentlichungsplattform und generative Cloud-KI werden derzeit nicht angeboten. Hinweise auf kommende Funktionen in Start, Raum und Inszenierung bedeuten weder Verfügbarkeit noch ein zugesagtes Veröffentlichungsdatum.
 
-Die App unterstützt derzeit **Apple-Silicon-Macs mit macOS 15.6 oder neuer**. Darstellung kann nach System, Gerät und Material variieren; Anforderungen späterer Versionen ergeben sich aus deren Veröffentlichungsinformationen.
+Die App unterstützt derzeit **Apple-Silicon-Macs mit macOS 15.0 oder neuer**. Darstellung kann nach System, Gerät und Material variieren; Anforderungen späterer Versionen ergeben sich aus deren Veröffentlichungsinformationen.
 
 ## 2. Lizenz und Komponenten Dritter
 
@@ -69,7 +69,7 @@ Erstellen Sie vor umfangreicher Bearbeitung, Massenlöschung, Import, Gerätewec
 
 ## 5. iCloud-Synchronisierung
 
-Synchronisierung ist zunächst aus und kann in der ersten Einrichtung oder Datenverwaltung direkt aktiviert werden. Lokale Nutzung bleibt ohne sie möglich. Anfänglich umfasst sie alle Daten; nach Aktivierung können Sie alle oder ausgewählte Inhalte festlegen. Erforderliche Beziehungen werden ergänzt, „alle“ umfasst auch zukünftige Inhalte. Gespeichert wird in der privaten App-Datenbank des aktuellen iCloud-Systemkontos, ohne Veröffentlichung an andere Nutzer.
+Synchronisierung ist zunächst aus und kann unter Einstellungen → Datenverwaltung aktiviert werden. Lokale Nutzung bleibt ohne sie möglich. Anfänglich umfasst sie alle Daten; nach Aktivierung können Sie alle oder ausgewählte Inhalte festlegen. Erforderliche Beziehungen werden ergänzt, „alle“ umfasst auch zukünftige Inhalte. Gespeichert wird in der privaten App-Datenbank des aktuellen iCloud-Systemkontos, ohne Veröffentlichung an andere Nutzer.
 
 Die Schalterzeile erläutert private Kontospeicherung, keine Übermittlung an Entwickler oder andere Server und den Erhalt bestehender Kopien. Sie aktivieren direkt, ohne Bestätigungsdialog oder Erklärungskästchen. Die Region folgt dem Systemkonto, ohne manuelle Auswahl. Kontowechsel pausiert den Abgleich; aktives erneutes Einschalten verwendet das aktuelle Konto. Die Oberfläche erfasst kein Alter und keine Sorgeberechtigtenidentität. Unter 14-Jährige benötigen dennoch Anleitung und erforderliche Einwilligungen nach den Kinderregeln der Datenschutzerklärung, auch zur Synchronisierungsentscheidung. Empfänger, Regionen, Kontakte und Rechte stehen dort in Abschnitten 8 und 10.
 
